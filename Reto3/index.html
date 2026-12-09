@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Registro de la persona Usuaria</h1>
+
+    <form action="index.html" method="get">
+        
+        <div class="datos">
+            <label for="nombre">Nombre(s)</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Nombre(s)">
+
+            <br>
+
+            <label for="apellido">Apellidos*</label>
+            <input type="text" id="apellido" name="apellido" required placeholder="Apellidos">
+
+            <br>
+
+            <label for="correo">Correo Electronico*</label>
+            <input type="email" id="correo" name="correo" required placeholder="ejemplo@ejemplo.com">
+
+            <br>
+
+            <label for="contrasena">Contraseña*</label>
+            <input type="password" name="contrasena" id="contrasena" required>
+
+        </div>
+
+        <div class="descripciones">
+            <label for="descripcion">Descripcion</label>
+            <br>
+            <textarea name="descripcion" id="descripcion" rows="5" cols="40" placeholder="Introducete a ti mismo..."></textarea>
+        </div>
+
+        <div class="opciones">
+            <fieldset>
+                <legend>Intereses</legend>
+                <input type="checkbox" name="intereses" id="tecnologia" value="tecnologia">
+                <label for="tecnologia">Tecnologia</label>
+
+                <br>
+
+                <input type="checkbox" name="intereses" id="arte" value="arte">
+                <label for="arte">Arte</label>
+
+                <br>
+
+                <input type="checkbox" name="intereses" id="deporte" value="deporte">
+                <label for="deporte">Deporte</label>
+
+                <br>
+
+                <input type="checkbox" name="intereses" id="cocina" value="cocina">
+                <label for="cocina">Cocina</label>
+
+                <br>
+
+                <input type="checkbox" name="intereses" id="conduccion" value="conduccion">
+                <label for="conduccion">Conduccion</label>
+                
+                <br>
+
+                <input type="checkbox" name="intereses" id="construccion" value="construccion">
+                <label for="construccion">Construccion</label>
+
+            </fieldset>
+        </div>
+
+        <div class="enviar">
+            <button id="envio" type="submit">Registrarse</button>
+        </div>
+    </form>
+</body>
+</html>
